@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My File Manager</string>
+    <string name="tab_images">Images</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_pdf">PDFs</string>
+    <string name="tab_documents">Docs</string>
+    <string name="tab_apk">APKs</string>
+    <string name="no_files">Koi file nahi mili</string>
+    <string name="delete_confirm">Delete karo?</string>
+    <string name="provider_authority">com.filemanager.app.provider</string>
+</resources>
